@@ -1,0 +1,9 @@
+steps:
+  - name: 'gcr.io/cloud-builders/gradle'
+    args: ['assembleDebug']
+
+artifacts:
+  objects:
+    location: 'gs://your-artifacts-bucket/friday/'
+    paths:
+      - 'app/build/outputs/apk/debug/app-debug.apk'
